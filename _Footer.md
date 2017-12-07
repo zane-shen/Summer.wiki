@@ -1,1 +1,1 @@
-@copyright 2017-present
+© copyright zane shen 2017-present
